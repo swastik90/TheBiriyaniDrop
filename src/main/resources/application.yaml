@@ -1,0 +1,14 @@
+spring.application.name: TheBiriyaniDrop
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/thebiriyanidrop_db
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    # control schema generation: none | validate | update | create | create-drop
+    hibernate:
+      ddl-auto: create
+    # whether to log SQL statements
+    show-sql: true
